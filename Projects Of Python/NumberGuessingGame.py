@@ -17,5 +17,5 @@ while guess != number:
     guess = int(input("Enter your guess: "))
     tries = tries + 1
 
-print("🎉 Congratulations! You guessed the correct number!")
+print("Congratulations! You guessed the correct number!")
 print("You guessed the number in", tries, "tries.")
